@@ -1,0 +1,40 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fredoka:wght@500;600;700&display=swap');
+
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #14213d;
+  --color-sky: #38a8ff;
+  --color-sky-soft: #e6f4ff;
+  --color-sun: #ffc83d;
+  --color-coral: #ff5d5d;
+  --color-mint: #2ec4a6;
+
+  --font-display: "Fredoka", system-ui, sans-serif;
+  --font-body: "DM Sans", system-ui, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-sky-soft);
+  color: var(--color-ink);
+  font-family: var(--font-body);
+  overflow-x: hidden;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+  font-family: var(--font-display);
+}
+
+/* Section links should not hide under the sticky header */
+section[id] {
+  scroll-margin-top: 4.5rem;
+}

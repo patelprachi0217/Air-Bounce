@@ -1,17 +1,15 @@
 import { useState } from 'react'
 import { AnimatePresence, motion } from 'motion/react'
 import { FaQuestionCircle } from 'react-icons/fa'
-import { FiSearch } from 'react-icons/fi'
 import InnerHero from '../../components/common/InnerHero'
 import PageCTA from '../../components/common/PageCTA'
 import { faqs } from '../../data/faqsData'
 
 function FAQs() {
   const [openIndex, setOpenIndex] = useState<number | null>(0) // which question is open
-  const [search, setSearch] = useState('') // text typed in the search box
 
   // Keep only the questions that match the search text
-  const shown = faqs.items.filter((item) => item.q.toLowerCase().includes(search.toLowerCase()))
+  const shown = faqs.items.filter((item) => item.q.toLowerCase())
 
   return (
     <main>
@@ -24,19 +22,6 @@ function FAQs() {
 
       <section className="px-5 py-24">
         <div className="mx-auto max-w-4xl">
-          {/* Search box */}
-          <label className="flex items-center gap-3 rounded-full bg-white px-6 py-4 shadow-xl shadow-sky/20">
-            <FiSearch className="text-xl text-sky" />
-            <input
-              value={search}
-              onChange={(event) => {
-                setSearch(event.target.value)
-                setOpenIndex(null)
-              }}
-              placeholder="Search a question... (try “parking”)"
-              className="w-full bg-transparent font-medium outline-none"
-            />
-          </label>
 
           <div className="mt-8 space-y-3">
             {shown.length === 0 && (

@@ -8,7 +8,11 @@ import WordReveal from '../common/WordReveal'
 const inputClass =
   'mt-2 w-full rounded-2xl border-2 border-transparent bg-white px-4 py-3 font-medium outline-none transition-colors focus:border-sky'
 
-function ContactSection() {
+type Props = {
+  showTitle?: boolean // false on the Contact page (InnerHero already has the title)
+}
+
+function ContactSection({ showTitle = true }: Props) {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     // TODO: send the form data to your backend / email service here.
@@ -18,10 +22,14 @@ function ContactSection() {
 
   return (
     <section id="contact" className="px-5 py-28">
-      <WordReveal text={contact.title} className="text-center font-display text-5xl font-bold sm:text-7xl" />
-      <h3 className="mt-4 text-center font-display text-2xl font-semibold text-sky">{contact.subtitle}</h3>
+      {showTitle && (
+        <>
+          <WordReveal text={contact.title} className="text-center font-display text-5xl font-bold sm:text-7xl" />
+          <h3 className="mt-4 text-center font-display text-2xl font-semibold text-sky">{contact.subtitle}</h3>
+        </>
+      )}
 
-      <div className="mx-auto mt-14 grid max-w-6xl gap-10 lg:grid-cols-[1.5fr_1fr]">
+      <div className={`mx-auto grid max-w-6xl gap-10 lg:grid-cols-[1.5fr_1fr] ${showTitle ? 'mt-14' : ''}`}>
         <motion.form
           onSubmit={handleSubmit}
           className="grid gap-5 rounded-[2.5rem] bg-sun/40 p-6 sm:grid-cols-2 sm:p-10"

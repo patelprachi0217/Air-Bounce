@@ -2,6 +2,7 @@ import { motion } from 'motion/react'
 import { branches, events } from '../../data/branches'
 import WordReveal from '../common/WordReveal'
 import { ArrowIcon } from '../common/Icons'
+import { bookingUrl } from '../../data/booking'
 
 const colors = ['bg-sun', 'bg-sky text-white', 'bg-white', 'bg-white']
 
@@ -42,6 +43,9 @@ function BranchesSection() {
 
             {!branch.comingSoon && (
               <a
+                href={bookingUrl}
+                target="_blank"
+                rel="noreferrer"
                 className="mt-8 inline-flex w-fit items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white transition-transform hover:scale-105"
               >
                 {events.bookLabel}

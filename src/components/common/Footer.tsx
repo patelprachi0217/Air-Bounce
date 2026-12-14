@@ -1,3 +1,5 @@
+import { Link } from 'react-router-dom'
+import { motion } from 'motion/react'
 import { footer } from '../../data/footer'
 import footerLogo from '../../assets/air-bounce-1.svg'
 import Wave from './Wave'
@@ -10,7 +12,7 @@ function Footer() {
     <footer className="relative mt-24 bg-ink px-5 pb-10 pt-20 text-white">
       <Wave color="text-ink" />
 
-      <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-4">
+      <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_1.5fr_0.9fr_1fr]">
 
         <div>
           <img src={footerLogo} alt="Air Bounce" className="h-14 w-auto" />
@@ -28,14 +30,46 @@ function Footer() {
         {/* Event updates */}
         <div>
           <h3 className="font-display text-2xl font-semibold text-sun">{footer.updatesTitle}</h3>
+
+          {/* Email box: white pill with the red button inside it */}
+          <form
+            onSubmit={(event) => {
+              event.preventDefault()
+              // TODO: send the email to your backend / newsletter service here.
+              const email = new FormData(event.currentTarget).get('email')
+              console.log('Event updates email:', email)
+              event.currentTarget.reset()
+            }}
+            className="mt-5 flex overflow-hidden rounded-full bg-white p-1"
+          >
+            <input
+              name="email"
+              type="email"
+              required
+              placeholder={footer.emailPlaceholder}
+              className="min-w-0 flex-1 bg-transparent px-4 text-sm font-medium text-ink outline-none placeholder:text-ink/50"
+            />
+            <motion.button
+              type="submit"
+              className="shrink-0 rounded-full bg-coral px-5 py-3 text-sm font-bold text-white"
+              whileHover={{ scale: 1.05 }}
+              whileTap={{ scale: 0.94 }}
+            >
+              {footer.followLabel}
+            </motion.button>
+          </form>
         </div>
 
-        {/* Links (plain text) */}
+        {/* Links */}
         <div>
           <h3 className="font-display text-2xl font-semibold text-sun">{footer.linksTitle}</h3>
           <ul className="mt-5 space-y-2 font-medium">
-            {footer.links.map((label) => (
-              <li key={label}>{label}</li>
+            {footer.links.map((link) => (
+              <li key={link.label}>
+                <Link to={link.to} className="transition-colors hover:text-sun">
+                  {link.label}
+                </Link>
+              </li>
             ))}
           </ul>
         </div>

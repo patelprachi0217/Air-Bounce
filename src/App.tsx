@@ -7,6 +7,7 @@ import About from './pages/about/About'
 import FAQs from './pages/faqs/FAQs'
 import ContactUs from './pages/contactus/ContactUs'
 import Footer from './components/common/Footer'
+import ScrollToTop from './components/common/ScrollToTop'
 
 export default function App() {
   return (
@@ -14,6 +15,7 @@ export default function App() {
     // system settings get a calmer site automatically.
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
+        <ScrollToTop />
 
         <AnnouncementBar />
         <Navbar />

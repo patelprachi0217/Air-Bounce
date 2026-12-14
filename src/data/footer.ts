@@ -5,7 +5,14 @@ export const footer = {
     email: 'airbounce01@gmail.com',
     updatesTitle: 'Get Event updates',
     linksTitle: 'Links',
-    links: ['About Us', 'Cancellation & Refund Policy', 'Privacy Policy', 'Terms & Conditions'],
+    links: [
+        { label: 'About Us', to: '/about' },
+        { label: 'Events', to: '/events' },
+        { label: 'FAQs', to: '/faq' },
+        { label: 'Contact Us', to: '/contact' },
+    ],
+    emailPlaceholder: 'Enter your email here*',
+    followLabel: 'Follow us',
     addresses: [
         {
             city: 'Surat',

@@ -50,19 +50,6 @@ function InnerHero({ title, subtitle, icon: Icon, color = 'sky' }: Props) {
 
         <div className="relative z-10 mx-auto max-w-4xl">
           {/* Breadcrumb: Home > Page name */}
-          <motion.nav
-            aria-label="Breadcrumb"
-            className="mb-6 inline-flex items-center gap-1 rounded-full bg-white/25 px-4 py-1.5 text-sm font-bold"
-            initial={{ opacity: 0, y: -20 }}
-            animate={{ opacity: 1, y: 0 }}
-            transition={{ duration: 0.5 }}
-          >
-            <Link to="/" className="hover:underline">
-              Home
-            </Link>
-            <FiChevronRight className="h-4 w-4" />
-            <span>{title}</span>
-          </motion.nav>
 
           {/* Icon that pops in and then wiggles */}
           {Icon && (

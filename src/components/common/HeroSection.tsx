@@ -64,8 +64,6 @@ function HeroSection() {
 
           <motion.a
             href={bookingUrl}
-            target="_blank"
-            rel="noreferrer"
             className="mt-10 inline-flex items-center gap-3 rounded-full bg-coral px-9 py-4 text-lg font-bold text-white shadow-xl"
             initial={{ opacity: 0, scale: 0.5 }}
             animate={{ opacity: 1, scale: 1 }}

@@ -62,13 +62,21 @@ function Navbar() {
           {/* Desktop Booking Button */}
           <a
             href={bookingUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden rounded-full bg-coral px-5 py-2.5 text-sm font-bold text-white transition-transform hover:scale-105 md:block"
+            className="group relative hidden items-center justify-center overflow-hidden rounded-full border-2 border-coral bg-transparent px-8 py-2.5 text-sm font-bold text-coral transition-colors duration-300 hover:text-white md:inline-flex"
           >
-            Booking
-          </a>
+            {/* Sliding background */}
+            <span className="absolute left-0 top-1/2 h-0 w-full -translate-y-1/2 bg-coral transition-all duration-400 ease-in-out group-hover:top-0 group-hover:h-full group-hover:translate-y-0" />
 
+            {/* Arrow */}
+            <span className="absolute right-0 flex h-9 w-9 translate-x-full items-center justify-start text-xl transition-transform duration-300 ease-in-out group-hover:-translate-x-1">
+              →
+            </span>
+
+            {/* Button text */}
+            <span className="relative z-10 transition-transform duration-300 group-hover:-translate-x-2">
+              Booking
+            </span>
+          </a>
           {/* Mobile Menu Button */}
           <button
             onClick={() => setMenuOpen((open) => !open)}

@@ -8,7 +8,7 @@ import WordReveal from '../common/WordReveal'
 const inputClass =
   'mt-2 w-full rounded-2xl border-2 border-transparent bg-white px-4 py-3 font-medium outline-none transition-colors focus:border-sky'
 
-export default function Contact() {
+function ContactSection() {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
     // TODO: send the form data to your backend / email service here.
@@ -63,7 +63,7 @@ export default function Contact() {
             {footer.addresses.map((a, i) => (
               <motion.div
                 key={a.city}
-                className="rounded-[2rem] bg-white p-6 shadow-xl shadow-sky/20"
+                className="rounded-4xl bg-white p-6 shadow-xl shadow-sky/20"
                 initial={{ opacity: 0, x: 60 }}
                 whileInView={{ opacity: 1, x: 0 }}
                 viewport={{ once: true, amount: 0.4 }}
@@ -90,3 +90,4 @@ export default function Contact() {
     </section>
   )
 }
+export default ContactSection

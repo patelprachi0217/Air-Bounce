@@ -10,6 +10,7 @@ import photo6 from '../../assets/UNR02223.webp'
 const photos = [photo1, photo2, photo3, photo4, photo5, photo6]
 
 // Surat gallery: text from content.ts, photos imported from src/assets.
-export default function SuratGallery() {
+function SuratGallery() {
   return <Gallery title={suratGallery.title} shareLabel={suratGallery.shareLabel} photos={photos} />
 }
+export default SuratGallery

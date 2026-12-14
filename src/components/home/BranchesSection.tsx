@@ -5,7 +5,7 @@ import { ArrowIcon } from '../common/Icons'
 
 const colors = ['bg-sun', 'bg-sky text-white', 'bg-white', 'bg-white']
 
-export default function Branches() {
+function BranchesSection() {
   return (
     <section className="px-5 py-28">
       <div className="mx-auto max-w-6xl text-center">
@@ -18,7 +18,7 @@ export default function Branches() {
         {branches.map((branch, i) => (
           <motion.article
             key={branch.name}
-            className={`flex min-h-72 flex-col justify-between rounded-[2rem] p-7 shadow-xl shadow-sky/20 ${colors[i]} ${branch.comingSoon ? 'border-4 border-dashed border-sky/50' : ''
+            className={`flex min-h-72 flex-col justify-between rounded-4xl p-7 shadow-xl shadow-sky/20 ${colors[i]} ${branch.comingSoon ? 'border-4 border-dashed border-sky/50' : ''
               }`}
             initial={{ opacity: 0, y: 120, rotateX: -30 }}
             whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
@@ -33,7 +33,7 @@ export default function Branches() {
                 <p className="font-bold">Coming Soon</p>
               ) : (
                 branch.lines?.map((line) => (
-                  <p key={line} className="break-words font-medium">
+                  <p key={line} className="wrap-break-word font-medium">
                     {line}
                   </p>
                 ))
@@ -54,3 +54,4 @@ export default function Branches() {
     </section>
   )
 }
+export default BranchesSection

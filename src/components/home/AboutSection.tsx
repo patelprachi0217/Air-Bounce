@@ -6,7 +6,7 @@ import Reveal from '../common/Reveal'
 import { ArrowIcon } from '../common/Icons'
 import { Sparkles } from 'lucide-react'
 
-export default function About() {
+function AboutSection() {
   return (
     <section id="about" className="px-5 py-28">
       <WordReveal text={about.title} className="text-center font-display text-5xl font-bold sm:text-7xl" />
@@ -49,3 +49,4 @@ export default function About() {
     </section>
   )
 }
+export default AboutSection

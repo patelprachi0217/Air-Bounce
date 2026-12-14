@@ -5,7 +5,7 @@ import WordReveal from '../common/WordReveal'
 // Card colors, used in order.
 const cardColors = ['bg-white', 'bg-sun', 'bg-white', 'bg-mint/30']
 
-export default function Reviews() {
+function ReviewsSection() {
   return (
     <section className="relative px-5 py-24">
       <WordReveal text="Reviews" className="mb-14 text-center font-display text-6xl font-bold sm:text-8xl" />
@@ -23,7 +23,7 @@ export default function Reviews() {
           >
             {/* Inner div: slides in once when scrolled into view */}
             <motion.div
-              className={`relative h-full rounded-[2rem] p-7 shadow-xl shadow-sky/20 ${cardColors[i % cardColors.length]}`}
+              className={`relative h-full rounded-4xl p-7 shadow-xl shadow-sky/20 ${cardColors[i % cardColors.length]}`}
               initial={{ opacity: 0, y: 80, rotate: i % 2 === 0 ? -6 : 6 }}
               whileInView={{ opacity: 1, y: 0, rotate: i % 2 === 0 ? -2 : 2 }}
               viewport={{ once: true, amount: 0.4 }}
@@ -41,3 +41,4 @@ export default function Reviews() {
     </section>
   )
 }
+export default ReviewsSection

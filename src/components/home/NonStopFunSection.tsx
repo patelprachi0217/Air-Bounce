@@ -22,7 +22,7 @@ function Word({ word, index, total, progress }: { word: string; index: number; t
   )
 }
 
-export default function NonStopFun() {
+function NonStopFunSection() {
   const textRef = useRef<HTMLParagraphElement>(null)
   const sectionRef = useRef<HTMLElement>(null)
 
@@ -73,3 +73,4 @@ export default function NonStopFun() {
     </section>
   )
 }
+export default NonStopFunSection

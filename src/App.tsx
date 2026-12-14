@@ -1,16 +1,11 @@
 import { MotionConfig } from 'motion/react'
+import { BrowserRouter, Route, Routes } from 'react-router-dom'
 import AnnouncementBar from './components/common/AnnouncementBar'
-import Header from './components/common/Header'
-import Hero from './components/common/Hero'
-import Reviews from './components/home/Reviews'
-import NonStopFun from './components/home/NonStopFun'
-import Branches from './components/home/Branches'
-import SuratGallery from './components/home/SuratGallery'
-import JodhpurGallery from './components/home/JodhpurGallery'
-import Attractions from './components/home/Attractions'
-import About from './components/home/About'
-import Faq from './components/home/Faq'
-import Contact from './components/home/Contact'
+import Navbar from './components/common/Navbar'
+import Home from './pages/home/Home'
+import About from './pages/about/About'
+import FAQs from './pages/faqs/FAQs'
+import ContactUs from './pages/contactus/ContactUs'
 import Footer from './components/common/Footer'
 
 export default function App() {
@@ -18,23 +13,20 @@ export default function App() {
     // reducedMotion="user": people who turned off animations in their
     // system settings get a calmer site automatically.
     <MotionConfig reducedMotion="user">
-      <AnnouncementBar />
-      <Header />
+      <BrowserRouter>
 
-      <main>
-        <Hero />
-        <Reviews />
-        <NonStopFun />
-        <Branches />
-        <SuratGallery />
-        <JodhpurGallery />
-        <Attractions />
-        <About />
-        <Faq />
-        <Contact />
-      </main>
+        <AnnouncementBar />
+        <Navbar />
 
-      <Footer />
+        <Routes>
+          <Route path="/" element={<Home />} />
+          <Route path="/about" element={<About />} />
+          <Route path="/faq" element={<FAQs />} />
+          <Route path="/contact" element={<ContactUs />} />
+        </Routes>
+
+        <Footer />
+      </BrowserRouter>
     </MotionConfig>
   )
 }

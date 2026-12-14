@@ -5,7 +5,7 @@ import { hero } from '../../data/content'
 import heroVideo from '../../assets/The-Air-Bounce.mp4'
 import { ArrowIcon } from './Icons'
 
-export default function Hero() {
+function HeroSection() {
   const sectionRef = useRef<HTMLElement>(null)
 
   // The section is taller than the screen. While you scroll through it,
@@ -96,3 +96,4 @@ export default function Hero() {
     </section>
   )
 }
+export default HeroSection

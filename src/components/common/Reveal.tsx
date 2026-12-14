@@ -8,7 +8,7 @@ type Props = {
 }
 
 // Fades + lifts its children into place when they scroll into view.
-export default function Reveal({ children, delay = 0, className = '' }: Props) {
+function Reveal({ children, delay = 0, className = '' }: Props) {
   return (
     <motion.div
       className={className}
@@ -21,3 +21,4 @@ export default function Reveal({ children, delay = 0, className = '' }: Props) {
     </motion.div>
   )
 }
+export default Reveal

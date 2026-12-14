@@ -5,7 +5,7 @@ import { FacebookIcon, InstagramIcon, YoutubeIcon } from './Icons'
 
 const socials = [YoutubeIcon, FacebookIcon, InstagramIcon]
 
-export default function Footer() {
+function Footer() {
   return (
     <footer className="relative mt-24 bg-ink px-5 pb-10 pt-20 text-white">
       <Wave color="text-ink" />
@@ -59,3 +59,4 @@ export default function Footer() {
     </footer>
   )
 }
+export default Footer

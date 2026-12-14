@@ -2,7 +2,7 @@ import { motion } from 'motion/react'
 import { announcement } from '../../data/content'
 import { Balloon } from 'lucide-react'
 // Top yellow strip with the Wednesday offer, scrolling from right to left.
-export default function AnnouncementBar() {
+function AnnouncementBar() {
 
   const items = [0, 1, 2, 3]
 
@@ -23,3 +23,4 @@ export default function AnnouncementBar() {
     </div>
   )
 }
+export default AnnouncementBar

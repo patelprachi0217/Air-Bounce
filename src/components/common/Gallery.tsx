@@ -16,7 +16,7 @@ const PAGE_SIZE = 6 // photos shown first, and added on every "Load More"
 // Different heights make the grid look natural (like a masonry wall).
 const shapes = ['aspect-[4/5]', 'aspect-square', 'aspect-[3/4]']
 
-export default function Gallery({ title, shareLabel, photos, loadMoreLabel }: Props) {
+function Gallery({ title, shareLabel, photos, loadMoreLabel }: Props) {
   const [visibleCount, setVisibleCount] = useState(loadMoreLabel ? PAGE_SIZE : photos.length)
   const [selected, setSelected] = useState<number | null>(null) // index of the photo open in the lightbox
   const gridRef = useRef<HTMLDivElement>(null)
@@ -107,3 +107,4 @@ export default function Gallery({ title, shareLabel, photos, loadMoreLabel }: Pr
     </section>
   )
 }
+export default Gallery

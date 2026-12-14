@@ -26,7 +26,7 @@ const photos = [
 ]
 
 // Jodhpur gallery: text from content.ts, photos imported from src/assets.
-export default function JodhpurGallery() {
+function JodhpurGallery() {
   return (
     <Gallery
       title={jodhpurGallery.title}
@@ -36,3 +36,4 @@ export default function JodhpurGallery() {
     />
   )
 }
+export default JodhpurGallery

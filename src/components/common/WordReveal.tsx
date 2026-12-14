@@ -9,7 +9,7 @@ type Props = {
 // Headline animation: every word slides up from behind a mask.
 // We watch the whole heading (not the words) to know when it is on screen,
 // because the words start hidden inside the mask.
-export default function WordReveal({ text, className = '' }: Props) {
+function WordReveal({ text, className = '' }: Props) {
   const ref = useRef<HTMLHeadingElement>(null)
   const inView = useInView(ref, { once: true, amount: 0.3 })
   const words = text.split(' ')
@@ -32,3 +32,4 @@ export default function WordReveal({ text, className = '' }: Props) {
     </h2>
   )
 }
+export default WordReveal

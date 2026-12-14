@@ -48,7 +48,7 @@ function PhotoCard({ item, index, total, position }: PhotoProps) {
   )
 }
 
-export default function Attractions() {
+function AttractionsSection() {
   const sectionRef = useRef<HTMLElement>(null)
   const [active, setActive] = useState(0)
   const total = attractions.items.length
@@ -121,3 +121,4 @@ export default function Attractions() {
     </section>
   )
 }
+export default AttractionsSection

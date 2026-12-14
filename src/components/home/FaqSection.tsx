@@ -3,7 +3,7 @@ import { AnimatePresence, motion } from 'motion/react'
 import { faqs } from '../../data/faqsData'
 import WordReveal from '../common/WordReveal'
 
-export default function Faq() {
+function FaqSection() {
   // Index of the open question (null = all closed). Only one is open at a time.
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
@@ -84,3 +84,4 @@ export default function Faq() {
     </section>
   )
 }
+export default FaqSection

@@ -1,4 +1,4 @@
-
+import { FiArrowRight } from 'react-icons/fi'
 import { useState } from 'react'
 import { Link } from 'react-router-dom'
 import {
@@ -67,9 +67,9 @@ function Navbar() {
             {/* Sliding background */}
             <span className="absolute left-0 top-1/2 h-0 w-full -translate-y-1/2 bg-coral transition-all duration-400 ease-in-out group-hover:top-0 group-hover:h-full group-hover:translate-y-0" />
 
-            {/* Arrow */}
-            <span className="absolute right-0 flex h-9 w-9 translate-x-full items-center justify-start text-xl transition-transform duration-300 ease-in-out group-hover:-translate-x-1">
-              →
+            {/* Arrow icon */}
+            <span className="absolute right-0 flex h-9 w-9 translate-x-full items-center justify-start transition-transform duration-300 ease-in-out group-hover:-translate-x-1">
+              <FiArrowRight className="h-5 w-5" />
             </span>
 
             {/* Button text */}

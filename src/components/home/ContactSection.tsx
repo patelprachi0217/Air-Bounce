@@ -22,7 +22,7 @@ function ContactSection({ showTitle = true }: Props) {
   }
 
   return (
-    <section id="contact" className="px-5 py-28">
+    <section id="contact" className="px-5 py-16">
       {showTitle && (
         <>
           <WordReveal text={contact.title} className="text-center font-display text-5xl font-bold sm:text-7xl" />

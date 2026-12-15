@@ -8,7 +8,7 @@ function FaqSection() {
   const [openIndex, setOpenIndex] = useState<number | null>(0)
 
   return (
-    <section id="faqs" className="px-5 py-28">
+    <section id="faqs" className="px-5 py-16">
       <div className="mx-auto grid max-w-6xl gap-12 lg:grid-cols-[1fr_1.6fr]">
         {/* Title stays on screen while the questions scroll */}
         <div className="lg:sticky lg:top-32 lg:self-start">

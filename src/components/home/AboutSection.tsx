@@ -9,7 +9,7 @@ import AnimatedButton from '../common/AnimatedButton'
 
 function AboutSection() {
   return (
-    <section id="about" className="px-5 py-28">
+    <section id="about" className="px-5 py-16">
       <WordReveal text={about.title} className="text-center font-display text-5xl font-bold sm:text-7xl" />
 
       <div className="mx-auto mt-14 grid max-w-6xl items-center gap-12 lg:grid-cols-2">

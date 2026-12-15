@@ -9,7 +9,7 @@ const colors = ['bg-sun', 'bg-sky text-white', 'bg-white', 'bg-white']
 
 function BranchesSection() {
   return (
-    <section className="px-5 py-28">
+    <section className="px-5 py-18">
       <div className="mx-auto max-w-6xl text-center">
         {/* Big main heading */}
         <WordReveal text={events.title} className="font-display text-6xl font-bold sm:text-8xl" />

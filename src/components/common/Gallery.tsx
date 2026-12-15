@@ -34,7 +34,7 @@ function Gallery({ title, shareLabel, photos, loadMoreLabel }: Props) {
   const columns = Array.from({ length: COLUMNS }, (_, col) => shown.filter((photo) => photo.index % COLUMNS === col))
 
   return (
-    <section className="px-5 py-24">
+    <section className="px-5 py-14">
       <div className="mx-auto max-w-6xl text-center">
         <WordReveal text={title} className="font-display text-4xl font-bold sm:text-6xl" />
       </div>
@@ -68,7 +68,7 @@ function Gallery({ title, shareLabel, photos, loadMoreLabel }: Props) {
       </div>
 
       {loadMoreLabel && visibleCount < photos.length && (
-        <div className="mt-24 text-center sm:mt-32">
+        <div className="mt-16 text-center sm:mt-24">
           <motion.button
             onClick={() => setVisibleCount((count) => count + PAGE_SIZE)}
             className="rounded-full bg-ink px-8 py-3.5 font-bold text-white"

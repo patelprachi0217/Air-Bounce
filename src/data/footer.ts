@@ -29,4 +29,8 @@ export const footer = {
 
     ],
     copyright: 'COPYRIGHT 2026 AIR BOUNCE',
+
+    credit: 'Designed & Developed by',
+    creditName: 'Webtek Digital Pvt. Ltd.',
+    creditUrl: 'https://webtekinc.in/',
 }

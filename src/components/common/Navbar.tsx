@@ -61,7 +61,7 @@ function Navbar() {
 
           {/* Desktop Booking Button */}
           <AnimatedButton className="hidden md:block">
-            <a href={bookingUrl} target="_blank" rel="noreferrer"
+            <a href={bookingUrl}
               className="block rounded-full bg-coral px-5 py-2.5 text-sm font-bold text-white">
               Booking
             </a>

@@ -12,7 +12,6 @@ function AnimatedTitle({ title }: { title: string }) {
             {words.map((word, i) => (
                 <motion.span
                     key={i}
-                    aria-hidden="true"
                     className="mr-[0.25em] inline-block"
                     initial={{ y: -300, opacity: 0, rotate: -12 }}
                     animate={{ y: 0, opacity: 1, rotate: 0 }}

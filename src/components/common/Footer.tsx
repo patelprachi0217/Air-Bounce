@@ -45,7 +45,6 @@ function Footer() {
           <form
             onSubmit={(event) => {
               event.preventDefault()
-              // TODO: send the email to your backend / newsletter service here.
               const email = new FormData(event.currentTarget).get('email')
               console.log('Event updates email:', email)
               event.currentTarget.reset()
@@ -104,6 +103,15 @@ function Footer() {
 
       <div className="mx-auto mt-12 flex max-w-6xl flex-col items-center justify-between gap-2 border-t border-white/15 pt-6 text-sm text-white/70 sm:flex-row">
         <p>{footer.copyright}</p>
+        <p>
+          {footer.credit}{' '}
+          <a
+            href={footer.creditUrl}
+            className="font-bold text-white transition-colors hover:text-sun"
+          >
+            {footer.creditName}
+          </a>
+        </p>
       </div>
     </footer>
   )

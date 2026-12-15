@@ -20,7 +20,7 @@ function Footer() {
           <p className="mt-1 font-medium">{footer.email}</p>
           <div className="mt-6 flex gap-3">
             {socials.map((Icon, i) => (
-              <span key={i} className="grid h-11 w-11 place-items-center rounded-full bg-white/10">
+              <span key={i} className="grid h-11 w-11 cursor-pointer place-items-center rounded-full bg-white/10">
                 <Icon className="h-5 w-5" />
               </span>
             ))}

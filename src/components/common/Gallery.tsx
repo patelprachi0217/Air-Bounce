@@ -82,10 +82,10 @@ function Gallery({ title, shareLabel, photos, loadMoreLabel }: Props) {
 
       <div className="mt-16 flex items-center justify-center gap-4">
         <h3 className="font-display text-xl font-semibold">{shareLabel}</h3>
-        <a className="grid h-11 w-11 place-items-center rounded-full bg-ink text-white transition-transform hover:-translate-y-1">
+        <a className="grid h-11 w-11 cursor-pointer place-items-center rounded-full bg-ink text-white transition-transform hover:-translate-y-1">
           <FacebookIcon className="h-5 w-5" />
         </a>
-        <a className="grid h-11 w-11 place-items-center rounded-full bg-ink text-white transition-transform hover:-translate-y-1">
+        <a className="grid h-11 w-11 cursor-pointer place-items-center rounded-full bg-ink text-white transition-transform hover:-translate-y-1">
           <InstagramIcon className="h-5 w-5" />
         </a>
       </div>

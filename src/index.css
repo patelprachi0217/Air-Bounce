@@ -38,3 +38,7 @@ h6 {
 section[id] {
   scroll-margin-top: 4.5rem;
 }
+
+button {
+  cursor: pointer;
+}

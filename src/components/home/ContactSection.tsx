@@ -10,13 +10,13 @@ const inputClass =
   'mt-2 w-full rounded-2xl border-2 border-transparent bg-white px-4 py-3 font-medium outline-none transition-colors focus:border-sky'
 
 type Props = {
-  showTitle?: boolean // false on the Contact page (InnerHero already has the title)
+  showTitle?: boolean
 }
 
 function ContactSection({ showTitle = true }: Props) {
   function handleSubmit(event: FormEvent<HTMLFormElement>) {
     event.preventDefault()
-    // TODO: send the form data to your backend / email service here.
+
     const data = Object.fromEntries(new FormData(event.currentTarget))
     console.log('Contact form:', data)
   }

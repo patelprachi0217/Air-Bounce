@@ -11,12 +11,14 @@ import PrivacyPolicy from './pages/privacy/PrivacyPolicy'
 import TermsConditions from './pages/terms/TermsConditions'
 import Footer from './components/common/Footer'
 import ScrollToTop from './components/common/ScrollToTop'
+import Seo from './components/common/Seo'
 
 export default function App() {
   return (
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
+        <Seo />
         {/*<AnnouncementBar /> */}
 
         <Navbar />

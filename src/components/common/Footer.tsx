@@ -107,6 +107,8 @@ function Footer() {
           {footer.credit}{' '}
           <a
             href={footer.creditUrl}
+            target="_blank"
+            rel="noopener"
             className="font-bold text-white transition-colors hover:text-sun"
           >
             {footer.creditName}

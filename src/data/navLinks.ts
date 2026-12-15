@@ -1,9 +1,11 @@
+import { bookingUrl } from './booking'
+
 export const navLinks = [
     { label: 'Home', to: "/" },
     { label: 'About Us', to: "/about" },
     {
         label: 'Booking',
-        to: 'https://link.district.in/DSTRKT/e00ahlj5',
+        to: bookingUrl,
         external: true,
     },
     { label: 'FAQs', to: "/faq" },

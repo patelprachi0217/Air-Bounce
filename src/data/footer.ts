@@ -1,4 +1,3 @@
-
 export const footer = {
     phone: '+91 (9070) 890-709',
     phoneHref: 'tel:+919070890709',
@@ -7,9 +6,14 @@ export const footer = {
     linksTitle: 'Links',
     links: [
         { label: 'About Us', to: '/about' },
-        { label: 'Booking', to: 'https://link.district.in/DSTRKT/e00ahlj5', external: true, },
-        { label: 'FAQs', to: '/faq' },
-        { label: 'Contact Us', to: '/contact' },
+        { label: 'Cancellation & Refund Policy', to: '/cancellation-refund-policy' },
+        { label: 'Privacy Policy', to: '/privacy-policy' },
+        { label: 'Terms & Conditions', to: '/terms-conditions' },
+    ],
+    socials: [
+        { name: 'YouTube', href: 'https://www.youtube.com/@AirBounceIndia' },
+        { name: 'Facebook', href: 'https://www.facebook.com/people/AirBounceindia/61584430611927/?mibextid=wwXIfr&rdid=HMSkqzyaEf04JOUG&share_url=https%3A%2F%2Fwww.facebook.com%2Fshare%2F1A9WidFmuz%2F%3Fmibextid%3DwwXIfr' },
+        { name: 'Instagram', href: 'https://www.instagram.com/airbounceindia/' },
     ],
     emailPlaceholder: 'Enter your email here*',
     followLabel: 'Follow us',

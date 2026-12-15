@@ -5,7 +5,7 @@ import Wave from './Wave'
 import { FacebookIcon, InstagramIcon, YoutubeIcon } from './Icons'
 import AnimatedButton from './AnimatedButton'
 
-const socials = [YoutubeIcon, FacebookIcon, InstagramIcon]
+const socialIcons = { YouTube: YoutubeIcon, Facebook: FacebookIcon, Instagram: InstagramIcon }
 
 function Footer() {
   return (
@@ -19,11 +19,21 @@ function Footer() {
           <p className="mt-6 font-bold">{footer.phone}</p>
           <p className="mt-1 font-medium">{footer.email}</p>
           <div className="mt-6 flex gap-3">
-            {socials.map((Icon, i) => (
-              <span key={i} className="grid h-11 w-11 cursor-pointer place-items-center rounded-full bg-white/10">
-                <Icon className="h-5 w-5" />
-              </span>
-            ))}
+            {footer.socials.map((social) => {
+              const Icon = socialIcons[social.name as keyof typeof socialIcons]
+              return (
+                <a
+                  key={social.name}
+                  href={social.href}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  aria-label={social.name}
+                  className="grid h-11 w-11 place-items-center rounded-full bg-white/10 transition-colors hover:bg-coral"
+                >
+                  <Icon className="h-5 w-5" />
+                </a>
+              )
+            })}
           </div>
         </div>
 
@@ -77,6 +87,14 @@ function Footer() {
             <div key={a.city}>
               <p className="font-bold">{a.city}</p>
               <p>{a.place}</p>
+              <a
+                href={a.mapUrl}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="mt-1 inline-block font-bold text-sun underline-offset-4 hover:underline"
+              >
+                View on Google Maps
+              </a>
               <p>{a.email}</p>
               <p>{a.phone}</p>
             </div>

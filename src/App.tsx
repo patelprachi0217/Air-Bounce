@@ -6,13 +6,14 @@ import Home from './pages/home/Home'
 import About from './pages/about/About'
 import FAQs from './pages/faqs/FAQs'
 import ContactUs from './pages/contactus/ContactUs'
+import CancellationRefund from './pages/cancellation/CancellationRefund'
+import PrivacyPolicy from './pages/privacy/PrivacyPolicy'
+import TermsConditions from './pages/terms/TermsConditions'
 import Footer from './components/common/Footer'
 import ScrollToTop from './components/common/ScrollToTop'
 
 export default function App() {
   return (
-    // reducedMotion="user": people who turned off animations in their
-    // system settings get a calmer site automatically.
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
@@ -25,6 +26,9 @@ export default function App() {
           <Route path="/about" element={<About />} />
           <Route path="/faq" element={<FAQs />} />
           <Route path="/contact" element={<ContactUs />} />
+          <Route path="/cancellation-refund-policy" element={<CancellationRefund />} />
+          <Route path="/privacy-policy" element={<PrivacyPolicy />} />
+          <Route path="/terms-conditions" element={<TermsConditions />} />
         </Routes>
 
         <Footer />

@@ -17,7 +17,6 @@ export type LegalPageData = {
   sections: LegalSection[]
 }
 
-// Shared look for the footer pages. Each page file passes its own text.
 function LegalContent({ data, icon }: { data: LegalPageData; icon: IconType }) {
   return (
     <main>

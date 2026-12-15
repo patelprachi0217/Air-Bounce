@@ -19,21 +19,14 @@ export const footer = {
     followLabel: 'Follow us',
     addresses: [
         {
-            city: 'Surat',
-            place: 'Airbounce surat opp. Bhagwan mahaveer college',
-            mapUrl: 'https://maps.app.goo.gl/N9taovRTbVvJ5zTR8?g_st=aw',
+            city: 'Gandhidham',
+            place: 'KPT Ground, Tagore Road / Adipur–Gandhidham Highway, Gandhidham, Gujarat 370205',
+            mapUrl: 'https://www.google.com/maps/place/Airbounce+India/@23.0684152,70.1084483,17z/data=!3m1!4b1!4m6!3m5!1s0x3be053006517c3db:0x6c6c2b6d1239b6f9!8m2!3d23.0684103!4d70.1110232!16s%2Fg%2F11n53442nt?entry=ttu&g_ep=EgoyMDI2MTIwOS4wIKXMDSoASAFQAw%3D%3D',
             email: 'airbounce01@gmail.com',
             phone: '+91 (9070) 890-709',
             phoneHref: 'tel:+919070890709',
         },
-        {
-            city: 'Jodhpur',
-            place: 'AirBounce, Jodhpur',
-            mapUrl: 'https://maps.app.goo.gl/RpJKszMPioJCLYzR9?g_st=aw',
-            email: 'airbouncerajasthan@gmail.com',
-            phone: '+91 (7300) 010-394',
-            phoneHref: 'tel:+917300010394',
-        },
+
     ],
     copyright: 'COPYRIGHT 2026 AIR BOUNCE',
 }

@@ -6,13 +6,8 @@ export const events = {
 
 export const branches = [
     {
-        name: 'SURAT',
-        lines: ['Opp. Mahaveer University, vesu, surat'],
+        name: 'GANDHIDHAM',
+        lines: ['KPT Ground, Tagore Road / Adipur–Gandhidham Highway, Gandhidham, Gujarat 370205'],
     },
-    {
-        name: 'Jodhpur',
-        lines: ['airbouncerajasthan@gmail.com', '(7300) 010-394'],
-    },
-    { name: 'Vadodara', comingSoon: true },
-    { name: 'Rajkot', comingSoon: true },
+
 ]

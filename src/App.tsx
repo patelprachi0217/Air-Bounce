@@ -1,6 +1,6 @@
 import { MotionConfig } from 'motion/react'
 import { BrowserRouter, Route, Routes } from 'react-router-dom'
-import AnnouncementBar from './components/common/AnnouncementBar'
+//import AnnouncementBar from './components/common/AnnouncementBar'
 import Navbar from './components/common/Navbar'
 import Home from './pages/home/Home'
 import About from './pages/about/About'
@@ -17,8 +17,8 @@ export default function App() {
     <MotionConfig reducedMotion="user">
       <BrowserRouter>
         <ScrollToTop />
+        {/*<AnnouncementBar /> */}
 
-        <AnnouncementBar />
         <Navbar />
 
         <Routes>

@@ -5,7 +5,7 @@ import { ArrowIcon } from '../common/Icons'
 import { bookingUrl } from '../../data/booking'
 import AnimatedButton from '../common/AnimatedButton'
 
-const colors = ['bg-sun', 'bg-sky text-white', 'bg-white', 'bg-white']
+const colors = ['bg-sun']
 
 function BranchesSection() {
   return (
@@ -16,12 +16,11 @@ function BranchesSection() {
         <p className="mt-6 font-display text-xl font-semibold text-sky sm:text-3xl">{events.subtitle}</p>
       </div>
 
-      <div className="mx-auto mt-14 grid max-w-6xl gap-6 sm:grid-cols-2 lg:grid-cols-4">
+      <div className="mx-auto mt-14 max-w-xl gap-6 text-center">
         {branches.map((branch, i) => (
           <motion.article
             key={branch.name}
-            className={`flex min-h-72 flex-col justify-between rounded-4xl p-7 shadow-xl shadow-sky/20 ${colors[i]} ${branch.comingSoon ? 'border-4 border-dashed border-sky/50' : ''
-              }`}
+            className={`flex min-h-72 flex-col justify-between rounded-4xl p-7 shadow-xl shadow-sky/20 ${colors[i]}`}
             initial={{ opacity: 0, y: 120, rotateX: -30 }}
             whileInView={{ opacity: 1, y: 0, rotateX: 0 }}
             viewport={{ once: true, amount: 0.3 }}
@@ -31,28 +30,29 @@ function BranchesSection() {
             <div>
               <h4 className="font-display text-3xl font-bold">{branch.name}</h4>
               <hr className="my-4 border-current opacity-30" />
-              {branch.comingSoon ? (
-                <p className="font-bold">Coming Soon</p>
-              ) : (
-                branch.lines?.map((line) => (
-                  <p key={line} className="wrap-break-word font-medium">
-                    {line}
-                  </p>
-                ))
-              )}
+              {branch.lines.map((line) => (
+                <p key={line} className="wrap-break-word font-medium">
+                  {line}
+                </p>
+              ))}
             </div>
 
-            {!branch.comingSoon && (
-              <AnimatedButton className="mt-8">
-                <a href={bookingUrl} target="_blank" rel="noreferrer"
-                  className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white">
+            <div className="mt-8 flex justify-center">
+              <AnimatedButton>
+                <a
+                  href={bookingUrl}
+                  target="_blank"
+                  rel="noreferrer"
+                  className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white"
+                >
                   {events.bookLabel}
                   <ArrowIcon className="h-4 w-4" />
                 </a>
               </AnimatedButton>
-            )}
+            </div>
           </motion.article>
         ))}
+
       </div>
     </section>
   )

@@ -41,8 +41,6 @@ function BranchesSection() {
               <AnimatedButton>
                 <a
                   href={bookingUrl}
-                  target="_blank"
-                  rel="noreferrer"
                   className="inline-flex items-center gap-2 rounded-full bg-ink px-5 py-2.5 text-sm font-bold text-white"
                 >
                   {events.bookLabel}

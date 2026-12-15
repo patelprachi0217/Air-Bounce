@@ -5,6 +5,7 @@ import WordReveal from '../common/WordReveal'
 import Reveal from '../common/Reveal'
 import { ArrowIcon } from '../common/Icons'
 import { Sparkles } from 'lucide-react'
+import AnimatedButton from '../common/AnimatedButton'
 
 function AboutSection() {
   return (
@@ -36,15 +37,15 @@ function AboutSection() {
 
       <div className="mx-auto mt-20 max-w-4xl text-center">
         <p className="mx-auto max-w-3xl text-lg font-medium leading-relaxed">{about.outro}</p>
-        <motion.a
-          href="#contact"
-          className="mt-8 inline-flex items-center gap-2 rounded-full bg-coral px-8 py-4 font-bold text-white"
-          whileHover={{ scale: 1.08 }}
-          whileTap={{ scale: 0.94 }}
-        >
-          {about.contactLabel}
-          <ArrowIcon className="h-5 w-5" />
-        </motion.a>
+        <AnimatedButton className="mt-8 inline-block">
+          <a
+            href="#contact"
+            className="inline-flex items-center gap-2 rounded-full bg-coral px-8 py-4 font-bold text-white"
+          >
+            {about.contactLabel}
+            <ArrowIcon className="h-5 w-5" />
+          </a>
+        </AnimatedButton>
       </div>
     </section>
   )

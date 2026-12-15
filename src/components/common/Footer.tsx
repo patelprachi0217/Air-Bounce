@@ -1,9 +1,9 @@
 import { Link } from 'react-router-dom'
-import { motion } from 'motion/react'
 import { footer } from '../../data/footer'
 import footerLogo from '../../assets/air-bounce-1.svg'
 import Wave from './Wave'
 import { FacebookIcon, InstagramIcon, YoutubeIcon } from './Icons'
+import AnimatedButton from './AnimatedButton'
 
 const socials = [YoutubeIcon, FacebookIcon, InstagramIcon]
 
@@ -49,14 +49,11 @@ function Footer() {
               placeholder={footer.emailPlaceholder}
               className="min-w-0 flex-1 bg-transparent px-4 text-sm font-medium text-ink outline-none placeholder:text-ink/50"
             />
-            <motion.button
-              type="submit"
-              className="shrink-0 rounded-full bg-coral px-5 py-3 text-sm font-bold text-white"
-              whileHover={{ scale: 1.05 }}
-              whileTap={{ scale: 0.94 }}
-            >
-              {footer.followLabel}
-            </motion.button>
+            <AnimatedButton>
+              <button type="submit" className="rounded-full bg-coral px-5 py-3 text-sm font-bold text-white">
+                {footer.followLabel}
+              </button>
+            </AnimatedButton>
           </form>
         </div>
 

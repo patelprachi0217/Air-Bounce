@@ -2,6 +2,7 @@ import { Link } from 'react-router-dom'
 import { motion } from 'motion/react'
 import { ArrowIcon } from './Icons'
 import WordReveal from './WordReveal'
+import AnimatedButton from './AnimatedButton'
 
 // Colored "call to action" box shown at the bottom of inner pages.
 // Usage: <PageCTA title="Ready to bounce?" text="..." label="Book Ticket" to="/contact" />
@@ -34,8 +35,7 @@ function PageCTA({ title, text, label, to }: Props) {
         <div className="relative z-10">
           <WordReveal text={title} className="font-display text-4xl font-bold sm:text-6xl" />
           <p className="mx-auto mt-5 max-w-2xl text-lg font-medium text-white/80">{text}</p>
-
-          <motion.div className="mt-8 inline-block" whileHover={{ scale: 1.08 }} whileTap={{ scale: 0.94 }}>
+          <AnimatedButton className="mt-8 inline-block">
             {isExternal ? (
               <a href={to} target="_blank" rel="noreferrer" className={buttonClass}>
                 {label}
@@ -47,7 +47,7 @@ function PageCTA({ title, text, label, to }: Props) {
                 <ArrowIcon className="h-5 w-5" />
               </Link>
             )}
-          </motion.div>
+          </AnimatedButton>
         </div>
       </motion.div>
     </section>

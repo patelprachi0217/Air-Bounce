@@ -3,6 +3,7 @@ import { motion } from 'motion/react'
 import { footer } from '../../data/footer'
 import { contact } from '../../data/contact'
 import WordReveal from '../common/WordReveal'
+import AnimatedButton from '../common/AnimatedButton'
 
 // Shared look for every input so the code below stays short.
 const inputClass =
@@ -55,14 +56,11 @@ function ContactSection({ showTitle = true }: Props) {
             <input name="address" type="text" className={inputClass} />
           </label>
 
-          <motion.button
-            type="submit"
-            className="rounded-full bg-coral px-8 py-4 font-bold text-white sm:col-span-2"
-            whileHover={{ scale: 1.03 }}
-            whileTap={{ scale: 0.96 }}
-          >
-            {contact.submitLabel}
-          </motion.button>
+          <AnimatedButton className="sm:col-span-2">
+            <button type="submit" className="rounded-full bg-coral px-8 py-4 font-bold text-white">
+              {contact.submitLabel}
+            </button>
+          </AnimatedButton>
         </motion.form>
 
         <div>
